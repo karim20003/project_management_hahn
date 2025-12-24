@@ -1,0 +1,27 @@
+# .gitignore for .NET + Node projects
+
+# Build artifacts
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider/IDE
+.idea/
+
+# Node
+node_modules/
+frontend/**/node_modules/
+npm-debug.log
+
+# Logs
+*.log
+
+# Env files
+.env
+
+# VS Code
+.vscode/
